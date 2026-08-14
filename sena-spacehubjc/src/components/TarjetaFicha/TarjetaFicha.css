@@ -1,0 +1,23 @@
+.tarjeta {
+  width: 220px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  border: 1px solid #ddd8f0;
+  box-shadow: 0 5px 15px #e8e4f5;
+}
+
+.tarjeta h3 {
+  color: #77728f;
+  font-size: 14px;
+}
+
+.tarjeta strong {
+  color: #6654b5;
+  font-size: 35px;
+}
+
+.tarjeta p {
+  color: #5b9ac2;
+  font-size: 12px;
+}

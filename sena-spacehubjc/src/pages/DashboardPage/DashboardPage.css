@@ -1,0 +1,17 @@
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: #f7f6ff;
+}
+
+.dashboard h1 {
+  color: #4f4680;
+}
+
+.dashboard .boton {
+  margin-bottom: 5px;
+}
